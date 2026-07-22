@@ -168,12 +168,6 @@ Response
 
 ---
 
-## 📸 Demo
-
-*(Add screenshots of the application here.)*
-
----
-
 ## 📈 Future Improvements
 
 - Display prediction confidence
