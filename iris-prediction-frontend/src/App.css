@@ -1,0 +1,36 @@
+.textbox{
+  padding: 5px;
+  font-size: large;
+  border: none;
+  border-radius: 5px;
+}
+
+h3{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.submit-btn{
+  display: block;
+  padding: 12px 24px;
+  width: 233.11px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 25px;
+  background-color: rgb(23, 199, 23);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.prediction{
+  padding: 30px;
+  font-size: xx-large;
+  border: none;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  text-align: center;
+  height: 40px;
+}

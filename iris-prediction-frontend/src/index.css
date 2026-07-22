@@ -1,0 +1,7 @@
+body{
+  background-color: #1A365D;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
